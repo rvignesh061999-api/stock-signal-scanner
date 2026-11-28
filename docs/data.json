@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:03:34.073423",
+  "updated_at": "2026-11-28T12:40:56.961853",
   "results": [
     {
       "symbol": "AAPL",
@@ -263,23 +263,23 @@
     },
     {
       "symbol": "RPOWER.NS",
-      "signal": "AVOID",
-      "price": 17.12,
+      "signal": "BUY",
+      "price": 17.11,
       "price_change_pct": -0.06,
-      "candle": "Doji",
-      "candle_signal": "NEUTRAL",
+      "candle": "Bullish Candle",
+      "candle_signal": "BUY",
       "candle_strength": "Weak",
-      "near_level": "none",
-      "support": 16.61,
+      "near_level": "support",
+      "support": 16.97,
       "resistance": 20.0,
       "volume_confirmed": false,
-      "vol_ratio": 0.4,
-      "sl_price": 16.86,
-      "tgt_price": 17.63,
+      "vol_ratio": 0.32,
+      "sl_price": 16.85,
+      "tgt_price": 17.62,
       "reasons": [
-        "Candle: Doji (Weak)",
-        "Not near a key level (support 16.61, resistance 20.0)",
-        "Volume not confirmed: 0.40x average \u2014 lower conviction"
+        "Candle: Bullish Candle (Weak)",
+        "Price near support (support 16.97, resistance 20.0)",
+        "Volume not confirmed: 0.32x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "IN"
@@ -358,23 +358,23 @@
     {
       "symbol": "RTNPOWER.NS",
       "signal": "AVOID",
-      "price": 6.43,
-      "price_change_pct": 2.88,
-      "candle": "Morning Star",
+      "price": 6.49,
+      "price_change_pct": 0.93,
+      "candle": "Bullish Candle",
       "candle_signal": "BUY",
-      "candle_strength": "Strong",
+      "candle_strength": "Weak",
       "near_level": "none",
-      "support": 6.06,
+      "support": 6.12,
       "resistance": 7.39,
       "volume_confirmed": false,
-      "vol_ratio": 1.03,
-      "sl_price": 6.33,
-      "tgt_price": 6.62,
+      "vol_ratio": 1.18,
+      "sl_price": 6.39,
+      "tgt_price": 6.68,
       "reasons": [
         "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
-        "Candle: Morning Star (Strong)",
-        "Not near a key level (support 6.06, resistance 7.39)",
-        "Volume not confirmed: 1.03x average \u2014 lower conviction"
+        "Candle: Bullish Candle (Weak)",
+        "Not near a key level (support 6.12, resistance 7.39)",
+        "Volume not confirmed: 1.18x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "IN"
@@ -382,8 +382,8 @@
     {
       "symbol": "SEPC.NS",
       "signal": "SHORT",
-      "price": 4.75,
-      "price_change_pct": -0.42,
+      "price": 4.79,
+      "price_change_pct": 0.84,
       "candle": "Bearish Candle",
       "candle_signal": "SELL",
       "candle_strength": "Weak",
@@ -391,13 +391,13 @@
       "support": 4.72,
       "resistance": 5.49,
       "volume_confirmed": false,
-      "vol_ratio": 0.86,
-      "sl_price": 4.82,
-      "tgt_price": 4.61,
+      "vol_ratio": 0.74,
+      "sl_price": 4.86,
+      "tgt_price": 4.65,
       "reasons": [
         "Candle: Bearish Candle (Weak)",
         "Price near support (support 4.72, resistance 5.49)",
-        "Volume not confirmed: 0.86x average \u2014 lower conviction"
+        "Volume not confirmed: 0.74x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "IN"
@@ -405,23 +405,23 @@
     {
       "symbol": "GTLINFRA.NS",
       "signal": "AVOID",
-      "price": 1.01,
-      "price_change_pct": 0.0,
-      "candle": "Bearish Candle",
-      "candle_signal": "SELL",
+      "price": 1.03,
+      "price_change_pct": 1.98,
+      "candle": "Bullish Candle",
+      "candle_signal": "BUY",
       "candle_strength": "Weak",
       "near_level": "none",
       "support": 0.98,
       "resistance": 1.15,
       "volume_confirmed": false,
-      "vol_ratio": 1.07,
-      "sl_price": 0.99,
-      "tgt_price": 1.04,
+      "vol_ratio": 0.91,
+      "sl_price": 1.01,
+      "tgt_price": 1.06,
       "reasons": [
-        "Candle reading (SELL) not confirmed by level or volume \u2014 treated as noise",
-        "Candle: Bearish Candle (Weak)",
+        "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
+        "Candle: Bullish Candle (Weak)",
         "Not near a key level (support 0.98, resistance 1.15)",
-        "Volume not confirmed: 1.07x average \u2014 lower conviction"
+        "Volume not confirmed: 0.91x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "IN"
