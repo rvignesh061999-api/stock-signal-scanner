@@ -14943,9 +14943,9 @@
     "source": "yahoo",
     "exit_rule": "same_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-11-30T05:01:27.850454",
+    "exit_price": 11.57,
+    "bars_to_exit": 0
   }
 ]
