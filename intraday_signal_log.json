@@ -15266,9 +15266,9 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-01T10:01:16.070149",
+    "exit_price": 14.15,
+    "bars_to_exit": 1
   }
 ]
