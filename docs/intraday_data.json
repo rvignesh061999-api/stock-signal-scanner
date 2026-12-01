@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T07:31:10.349000",
+  "updated_at": "2026-12-01T07:45:49.002331",
   "interval": "1h",
   "results": [
     {
       "symbol": "PCJEWELLER.NS",
       "signal": "SHORT",
-      "price": 14.21,
+      "price": 14.26,
       "reasons": [
         "Bearish body confirmed (close 14.2 < open 14.24)",
         "Closed in middle third of its own range (not climactic)",
@@ -30,7 +30,7 @@
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 17.84,
+      "price": 17.83,
       "reasons": [
         "Not the 10:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -50,7 +50,7 @@
     {
       "symbol": "RPOWER.NS",
       "signal": "AVOID",
-      "price": 17.59,
+      "price": 17.6,
       "reasons": [
         "Not the 10:15 (DOWN) or 14:15 (UP) decision hour for RPOWER's validated setups"
       ],
@@ -70,7 +70,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "SHORT",
-      "price": 36.36,
+      "price": 36.42,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 36.32 < open 36.55)",
@@ -95,7 +95,7 @@
     {
       "symbol": "SEPC.NS",
       "signal": "SHORT",
-      "price": 4.74,
+      "price": 4.75,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 4.73 < open 4.75)",
@@ -159,7 +159,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1162.7,
+      "price": 1167.1,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
