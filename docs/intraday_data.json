@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:01:26.794438",
+  "updated_at": "2026-12-02T07:15:54.424514",
   "interval": "1h",
   "results": [
     {
@@ -45,7 +45,7 @@
     {
       "symbol": "RPOWER.NS",
       "signal": "AVOID",
-      "price": 17.35,
+      "price": 17.38,
       "reasons": [
         "Not the 10:15 (DOWN) or 14:15 (UP) decision hour for RPOWER's validated setups"
       ],
@@ -65,7 +65,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "SHORT",
-      "price": 35.78,
+      "price": 35.88,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 35.75 < open 35.84)",
@@ -154,7 +154,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1147.5,
+      "price": 1146.5,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
