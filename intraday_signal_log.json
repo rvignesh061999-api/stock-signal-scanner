@@ -15384,5 +15384,43 @@
     "outcome_checked_at": null,
     "exit_price": null,
     "bars_to_exit": null
+  },
+  {
+    "logged_at": "2026-12-02T07:31:07.512155",
+    "signal_bar_date": "2026-12-02 06:45:00",
+    "symbol": "SUZLON.NS",
+    "signal": "SHORT",
+    "price": 35.86,
+    "sl_price": null,
+    "tgt_price": null,
+    "candle": "-",
+    "near_level": "-",
+    "volume_confirmed": false,
+    "source": "yahoo",
+    "exit_rule": "next_bar_close",
+    "predicted_direction": "DOWN",
+    "outcome": null,
+    "outcome_checked_at": null,
+    "exit_price": null,
+    "bars_to_exit": null
+  },
+  {
+    "logged_at": "2026-12-02T07:31:07.512168",
+    "signal_bar_date": "2026-12-02 06:45:00",
+    "symbol": "SEPC.NS",
+    "signal": "SHORT",
+    "price": 4.7,
+    "sl_price": null,
+    "tgt_price": null,
+    "candle": "-",
+    "near_level": "-",
+    "volume_confirmed": false,
+    "source": "yahoo",
+    "exit_rule": "next_bar_close",
+    "predicted_direction": "DOWN",
+    "outcome": null,
+    "outcome_checked_at": null,
+    "exit_price": null,
+    "bars_to_exit": null
   }
 ]
