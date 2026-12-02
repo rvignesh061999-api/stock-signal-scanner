@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:45:47.646333",
+  "updated_at": "2026-12-02T08:01:23.996420",
   "interval": "1h",
   "results": [
     {
@@ -19,13 +19,13 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 17.54,
+      "price": 17.53,
       "reasons": [
         "Not the 10:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -39,13 +39,13 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
       "symbol": "RPOWER.NS",
       "signal": "AVOID",
-      "price": 17.41,
+      "price": 17.4,
       "reasons": [
         "Not the 10:15 (DOWN) or 14:15 (UP) decision hour for RPOWER's validated setups"
       ],
@@ -59,23 +59,23 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
       "symbol": "SUZLON.NS",
-      "signal": "SHORT",
+      "signal": "BUY",
       "price": 35.85,
       "reasons": [
-        "This is the 11:15 AM IST bar",
-        "Bearish body (close 35.75 < open 35.84)",
-        "Closed in the bottom third of its own range",
-        "DOWN SCORE = 3 \u2014 historical hit rate 66-68% across train/val/test, vs ~50-53% baseline (the tightest, most consistent spread found across the stocks analyzed)"
+        "Last completed bar is a Bullish Engulfing pattern",
+        "Closed in the top third of its own range",
+        "No gap into current bar (0.000% < 0.1% threshold)",
+        "UP SCORE = 2 \u2014 historical hit rate 53-73% across train/val/test, vs ~42-49% baseline"
       ],
       "source": "yahoo",
       "exit_rule": "next_bar_close",
-      "predicted_direction": "DOWN",
-      "confidence": "high",
+      "predicted_direction": "UP",
+      "confidence": "medium",
       "price_change_pct": 0,
       "candle": "-",
       "candle_strength": "-",
@@ -84,39 +84,15 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
       "symbol": "SEPC.NS",
-      "signal": "SHORT",
+      "signal": "AVOID",
       "price": 4.7,
       "reasons": [
-        "This is the 11:15 AM IST bar",
-        "Bearish body (close 4.7 < open 4.71)",
-        "DOWN SCORE = 2 \u2014 historical hit rate 58-68% across train/val/test, vs ~49-55% baseline (this stock's strongest structural DOWN bias of any analyzed \u2014 55% of all bars are DOWN regardless of setup)"
-      ],
-      "source": "yahoo",
-      "exit_rule": "next_bar_close",
-      "predicted_direction": "DOWN",
-      "confidence": "high",
-      "price_change_pct": 0,
-      "candle": "-",
-      "candle_strength": "-",
-      "near_level": "-",
-      "volume_confirmed": false,
-      "vol_ratio": 0,
-      "sl_price": null,
-      "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
-      "market": "IN"
-    },
-    {
-      "symbol": "IDEA.NS",
-      "signal": "AVOID",
-      "price": 11.66,
-      "reasons": [
-        "No gap-up at open \u2014 the only validated setup for this stock requires a gap up"
+        "Not the 11:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
       "source": "yahoo",
       "exit_rule": null,
@@ -128,7 +104,31 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
+      "market": "IN"
+    },
+    {
+      "symbol": "IDEA.NS",
+      "signal": "SHORT",
+      "price": 11.69,
+      "reasons": [
+        "This bar opened with a gap up of 0.086% vs the prior bar's close",
+        "DOWN SCORE = 1 \u2014 historical hit rate 56-60% (validation/test), vs ~44-50% baseline (strengthened out-of-sample \u2014 the cleanest single finding across all 8 stocks analyzed)",
+        "Predicts THIS SAME bar closes down (fades the gap), not the next bar"
+      ],
+      "source": "yahoo",
+      "exit_rule": "same_bar_close",
+      "predicted_direction": "DOWN",
+      "confidence": "medium",
+      "price_change_pct": 0,
+      "candle": "-",
+      "candle_strength": "-",
+      "near_level": "-",
+      "volume_confirmed": false,
+      "vol_ratio": 0,
+      "sl_price": null,
+      "tgt_price": null,
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
@@ -148,13 +148,13 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     },
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1149.6,
+      "price": 1152.4,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -168,7 +168,7 @@
       "vol_ratio": 0,
       "sl_price": null,
       "tgt_price": null,
-      "bar_date": "2026-12-02 06:45:00",
+      "bar_date": "2026-12-02 07:45:00",
       "market": "IN"
     }
   ]

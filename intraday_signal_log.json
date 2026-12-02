@@ -15342,10 +15342,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.061475",
+    "exit_price": 35.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-02T07:01:27.499269",
@@ -15361,10 +15361,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.212343",
+    "exit_price": 4.7,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-02T07:15:55.036469",
@@ -15380,10 +15380,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.061482",
+    "exit_price": 35.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-02T07:31:07.512155",
@@ -15399,10 +15399,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.061485",
+    "exit_price": 35.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-02T07:31:07.512168",
@@ -15418,10 +15418,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.212350",
+    "exit_price": 4.7,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-02T07:45:48.212831",
@@ -15436,6 +15436,44 @@
     "volume_confirmed": false,
     "source": "yahoo",
     "exit_rule": "next_bar_close",
+    "predicted_direction": "DOWN",
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-02T08:01:21.061486",
+    "exit_price": 35.85,
+    "bars_to_exit": 1
+  },
+  {
+    "logged_at": "2026-12-02T08:01:24.551784",
+    "signal_bar_date": "2026-12-02 07:45:00",
+    "symbol": "SUZLON.NS",
+    "signal": "BUY",
+    "price": 35.85,
+    "sl_price": null,
+    "tgt_price": null,
+    "candle": "-",
+    "near_level": "-",
+    "volume_confirmed": false,
+    "source": "yahoo",
+    "exit_rule": "next_bar_close",
+    "predicted_direction": "UP",
+    "outcome": null,
+    "outcome_checked_at": null,
+    "exit_price": null,
+    "bars_to_exit": null
+  },
+  {
+    "logged_at": "2026-12-02T08:01:24.551798",
+    "signal_bar_date": "2026-12-02 07:45:00",
+    "symbol": "IDEA.NS",
+    "signal": "SHORT",
+    "price": 11.69,
+    "sl_price": null,
+    "tgt_price": null,
+    "candle": "-",
+    "near_level": "-",
+    "volume_confirmed": false,
+    "source": "yahoo",
+    "exit_rule": "same_bar_close",
     "predicted_direction": "DOWN",
     "outcome": null,
     "outcome_checked_at": null,
