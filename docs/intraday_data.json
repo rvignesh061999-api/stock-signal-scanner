@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T06:01:27.129596",
+  "updated_at": "2026-12-03T06:16:03.536563",
   "interval": "1h",
   "results": [
     {
       "symbol": "PCJEWELLER.NS",
       "signal": "AVOID",
-      "price": 14.3,
+      "price": 14.2,
       "reasons": [
         "Neither the validated SELL nor BUY setup conditions were met"
       ],
@@ -25,7 +25,7 @@
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 17.46,
+      "price": 17.41,
       "reasons": [
         "10:15 bar but DOWN conditions not fully met (needs top-third close + no gap)"
       ],
@@ -45,7 +45,7 @@
     {
       "symbol": "RPOWER.NS",
       "signal": "SHORT",
-      "price": 17.44,
+      "price": 17.41,
       "reasons": [
         "This is the 10:15 AM IST bar",
         "Bearish body confirmed (close 17.44 < open 17.48)",
@@ -70,7 +70,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "AVOID",
-      "price": 35.3,
+      "price": 35.15,
       "reasons": [
         "Neither the validated DOWN nor UP setup conditions were met"
       ],
@@ -150,7 +150,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1152.1,
+      "price": 1150.9,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
