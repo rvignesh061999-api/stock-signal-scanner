@@ -15798,10 +15798,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.790850",
+    "exit_price": 34.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-04T07:01:29.630118",
@@ -15817,10 +15817,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.897572",
+    "exit_price": 4.61,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-04T07:15:49.419207",
@@ -15836,10 +15836,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.790860",
+    "exit_price": 34.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-04T07:31:11.905149",
@@ -15855,10 +15855,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.790863",
+    "exit_price": 34.85,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-04T07:31:11.905163",
@@ -15874,10 +15874,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.897581",
+    "exit_price": 4.61,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-04T07:45:50.493720",
@@ -15893,9 +15893,9 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-04T08:01:21.790864",
+    "exit_price": 34.85,
+    "bars_to_exit": 1
   }
 ]
