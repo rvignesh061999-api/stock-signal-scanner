@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T07:15:48.826801",
+  "updated_at": "2026-12-04T07:31:11.297009",
   "interval": "1h",
   "results": [
     {
       "symbol": "PCJEWELLER.NS",
       "signal": "AVOID",
-      "price": 14.42,
+      "price": 14.38,
       "reasons": [
         "Neither the validated SELL nor BUY setup conditions were met"
       ],
@@ -25,7 +25,7 @@
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 17.27,
+      "price": 17.31,
       "reasons": [
         "Not the 10:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -65,7 +65,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "SHORT",
-      "price": 34.79,
+      "price": 34.77,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 34.73 < open 34.98)",
@@ -90,7 +90,7 @@
     {
       "symbol": "SEPC.NS",
       "signal": "SHORT",
-      "price": 4.64,
+      "price": 4.63,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 4.64 < open 4.66)",
@@ -154,7 +154,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1161.8,
+      "price": 1160.0,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
