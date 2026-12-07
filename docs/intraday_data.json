@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:15:50.994592",
+  "updated_at": "2026-12-07T07:31:09.340944",
   "interval": "1h",
   "results": [
     {
@@ -25,7 +25,7 @@
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 17.63,
+      "price": 17.6,
       "reasons": [
         "Not the 10:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -45,7 +45,7 @@
     {
       "symbol": "RPOWER.NS",
       "signal": "AVOID",
-      "price": 17.51,
+      "price": 17.46,
       "reasons": [
         "Not the 10:15 (DOWN) or 14:15 (UP) decision hour for RPOWER's validated setups"
       ],
@@ -65,7 +65,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "SHORT",
-      "price": 34.79,
+      "price": 34.78,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 34.85 < open 34.9)",
@@ -90,7 +90,7 @@
     {
       "symbol": "SEPC.NS",
       "signal": "SHORT",
-      "price": 4.28,
+      "price": 4.29,
       "reasons": [
         "This is the 11:15 AM IST bar",
         "Bearish body (close 4.26 < open 4.31)",
@@ -158,7 +158,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "AVOID",
-      "price": 1214.8,
+      "price": 1218.2,
       "reasons": [
         "Not the 14:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
