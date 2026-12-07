@@ -16102,9 +16102,9 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "UP",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-07T10:01:21.958155",
+    "exit_price": 15.63,
+    "bars_to_exit": 1
   }
 ]
