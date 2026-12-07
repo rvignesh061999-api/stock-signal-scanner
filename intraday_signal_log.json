@@ -16045,10 +16045,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-07T08:01:23.172110",
+    "exit_price": 34.77,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-07T07:01:28.798500",
@@ -16064,10 +16064,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-07T08:01:23.377342",
+    "exit_price": 4.28,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-07T07:31:10.179835",
@@ -16083,9 +16083,9 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "DOWN",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "LOSS",
+    "outcome_checked_at": "2026-12-07T08:01:23.377349",
+    "exit_price": 4.28,
+    "bars_to_exit": 1
   }
 ]
