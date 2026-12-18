@@ -1,26 +1,25 @@
 {
-  "updated_at": "2026-12-17T20:55:43.352138",
+  "updated_at": "2026-12-18T00:12:01.551889",
   "results": [
     {
       "symbol": "AAPL",
-      "signal": "AVOID",
-      "price": 328.16,
-      "price_change_pct": 0.49,
+      "signal": "BUY",
+      "price": 328.73,
+      "price_change_pct": 0.66,
       "candle": "Bullish Engulfing",
       "candle_signal": "BUY",
       "candle_strength": "Strong",
       "near_level": "none",
       "support": 323.2,
       "resistance": 359.5,
-      "volume_confirmed": false,
-      "vol_ratio": 0.93,
-      "sl_price": 323.24,
-      "tgt_price": 338.0,
+      "volume_confirmed": true,
+      "vol_ratio": 1.44,
+      "sl_price": 323.8,
+      "tgt_price": 338.59,
       "reasons": [
-        "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Bullish Engulfing (Strong)",
         "Not near a key level (support 323.2, resistance 359.5)",
-        "Volume not confirmed: 0.93x average \u2014 lower conviction"
+        "Volume confirmed: 1.44x average (needs 1.3x for 1d)"
       ],
       "source": "yahoo",
       "market": "US"
@@ -28,8 +27,8 @@
     {
       "symbol": "MSFT",
       "signal": "AVOID",
-      "price": 438.93,
-      "price_change_pct": 3.94,
+      "price": 439.2,
+      "price_change_pct": 4.0,
       "candle": "Morning Star",
       "candle_signal": "BUY",
       "candle_strength": "Strong",
@@ -37,14 +36,14 @@
       "support": 418.67,
       "resistance": 526.49,
       "volume_confirmed": false,
-      "vol_ratio": 0.8,
-      "sl_price": 432.35,
-      "tgt_price": 452.1,
+      "vol_ratio": 1.26,
+      "sl_price": 432.61,
+      "tgt_price": 452.38,
       "reasons": [
         "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Morning Star (Strong)",
         "Not near a key level (support 418.67, resistance 526.49)",
-        "Volume not confirmed: 0.80x average \u2014 lower conviction"
+        "Volume not confirmed: 1.26x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -52,8 +51,8 @@
     {
       "symbol": "TSLA",
       "signal": "AVOID",
-      "price": 375.38,
-      "price_change_pct": 3.25,
+      "price": 376.03,
+      "price_change_pct": 3.43,
       "candle": "Bullish Candle",
       "candle_signal": "BUY",
       "candle_strength": "Weak",
@@ -61,14 +60,14 @@
       "support": 343.6,
       "resistance": 430.5,
       "volume_confirmed": false,
-      "vol_ratio": 0.58,
-      "sl_price": 369.75,
-      "tgt_price": 386.64,
+      "vol_ratio": 0.72,
+      "sl_price": 370.39,
+      "tgt_price": 387.31,
       "reasons": [
         "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Bullish Candle (Weak)",
         "Not near a key level (support 343.6, resistance 430.5)",
-        "Volume not confirmed: 0.58x average \u2014 lower conviction"
+        "Volume not confirmed: 0.72x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -76,8 +75,8 @@
     {
       "symbol": "NVDA",
       "signal": "AVOID",
-      "price": 137.79,
-      "price_change_pct": 11.77,
+      "price": 137.77,
+      "price_change_pct": 11.75,
       "candle": "Morning Star",
       "candle_signal": "BUY",
       "candle_strength": "Strong",
@@ -85,14 +84,14 @@
       "support": 118.25,
       "resistance": 171.5,
       "volume_confirmed": false,
-      "vol_ratio": 0.96,
-      "sl_price": 135.72,
-      "tgt_price": 141.92,
+      "vol_ratio": 1.16,
+      "sl_price": 135.7,
+      "tgt_price": 141.9,
       "reasons": [
         "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Morning Star (Strong)",
         "Not near a key level (support 118.25, resistance 171.5)",
-        "Volume not confirmed: 0.96x average \u2014 lower conviction"
+        "Volume not confirmed: 1.16x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -100,8 +99,8 @@
     {
       "symbol": "AMZN",
       "signal": "AVOID",
-      "price": 258.98,
-      "price_change_pct": 3.47,
+      "price": 259.43,
+      "price_change_pct": 3.65,
       "candle": "Morning Star",
       "candle_signal": "BUY",
       "candle_strength": "Strong",
@@ -109,14 +108,14 @@
       "support": 235.96,
       "resistance": 274.0,
       "volume_confirmed": false,
-      "vol_ratio": 0.68,
-      "sl_price": 255.1,
-      "tgt_price": 266.75,
+      "vol_ratio": 1.1,
+      "sl_price": 255.54,
+      "tgt_price": 267.21,
       "reasons": [
         "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Morning Star (Strong)",
         "Not near a key level (support 235.96, resistance 274.0)",
-        "Volume not confirmed: 0.68x average \u2014 lower conviction"
+        "Volume not confirmed: 1.10x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
