@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T09:55:49.990882",
+  "updated_at": "2026-12-25T09:58:24.289861",
   "interval": "1h",
   "results": [
     {
       "symbol": "PCJEWELLER.NS",
       "signal": "AVOID",
-      "price": 12.95,
+      "price": 13.04,
       "reasons": [
         "Neither the validated SELL nor BUY setup conditions were met"
       ],
@@ -25,7 +25,7 @@
     {
       "symbol": "YESBANK.NS",
       "signal": "AVOID",
-      "price": 19.71,
+      "price": 19.65,
       "reasons": [
         "Not the 10:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -45,7 +45,7 @@
     {
       "symbol": "RPOWER.NS",
       "signal": "AVOID",
-      "price": 15.31,
+      "price": 15.28,
       "reasons": [
         "14:15 bar but relative volume not in the validated 1.5-2.5x band"
       ],
@@ -65,7 +65,7 @@
     {
       "symbol": "SUZLON.NS",
       "signal": "AVOID",
-      "price": 31.03,
+      "price": 31.04,
       "reasons": [
         "Neither the validated DOWN nor UP setup conditions were met"
       ],
@@ -85,7 +85,7 @@
     {
       "symbol": "SEPC.NS",
       "signal": "AVOID",
-      "price": 3.31,
+      "price": 3.3,
       "reasons": [
         "Not the 11:15 hour \u2014 no validated setup exists for any other hour in this stock"
       ],
@@ -125,7 +125,7 @@
     {
       "symbol": "RTNPOWER.NS",
       "signal": "AVOID",
-      "price": 6.26,
+      "price": 6.27,
       "reasons": [
         "14:15 bar but relative volume not in the validated 1.5-2.5x band"
       ],
@@ -145,7 +145,7 @@
     {
       "symbol": "INFY.NS",
       "signal": "BUY",
-      "price": 1080.7,
+      "price": 1080.0,
       "reasons": [
         "This is the 14:15 IST bar",
         "Bearish body (close < open)",
