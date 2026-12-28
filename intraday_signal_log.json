@@ -16235,10 +16235,10 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "UP",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-28T10:57:30.529487",
+    "exit_price": 1087.2,
+    "bars_to_exit": 1
   },
   {
     "logged_at": "2026-12-25T09:58:25.722358",
@@ -16254,9 +16254,9 @@
     "source": "yahoo",
     "exit_rule": "next_bar_close",
     "predicted_direction": "UP",
-    "outcome": null,
-    "outcome_checked_at": null,
-    "exit_price": null,
-    "bars_to_exit": null
+    "outcome": "WIN",
+    "outcome_checked_at": "2026-12-28T10:57:30.529497",
+    "exit_price": 1087.2,
+    "bars_to_exit": 1
   }
 ]
