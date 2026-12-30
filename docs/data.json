@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-29T21:42:49.989497",
+  "updated_at": "2026-12-30T02:24:10.536937",
   "results": [
     {
       "symbol": "AAPL",
       "signal": "AVOID",
-      "price": 343.4,
-      "price_change_pct": -0.1,
+      "price": 343.76,
+      "price_change_pct": -0.55,
       "candle": "Bearish Candle",
       "candle_signal": "SELL",
       "candle_strength": "Weak",
       "near_level": "none",
       "support": 323.2,
-      "resistance": 354.7,
+      "resistance": 359.44,
       "volume_confirmed": false,
-      "vol_ratio": 0.48,
-      "sl_price": 338.25,
-      "tgt_price": 353.7,
+      "vol_ratio": 0.53,
+      "sl_price": 338.6,
+      "tgt_price": 354.07,
       "reasons": [
         "Candle reading (SELL) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Bearish Candle (Weak)",
-        "Not near a key level (support 323.2, resistance 354.7)",
-        "Volume not confirmed: 0.48x average \u2014 lower conviction"
+        "Not near a key level (support 323.2, resistance 359.44)",
+        "Volume not confirmed: 0.53x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -28,23 +28,23 @@
     {
       "symbol": "MSFT",
       "signal": "AVOID",
-      "price": 461.84,
-      "price_change_pct": -0.41,
+      "price": 463.73,
+      "price_change_pct": -0.62,
       "candle": "Bearish Candle",
       "candle_signal": "SELL",
       "candle_strength": "Weak",
       "near_level": "none",
       "support": 418.67,
-      "resistance": 484.8,
+      "resistance": 495.9,
       "volume_confirmed": false,
-      "vol_ratio": 0.42,
-      "sl_price": 454.91,
-      "tgt_price": 475.7,
+      "vol_ratio": 0.41,
+      "sl_price": 456.77,
+      "tgt_price": 477.64,
       "reasons": [
         "Candle reading (SELL) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Bearish Candle (Weak)",
-        "Not near a key level (support 418.67, resistance 484.8)",
-        "Volume not confirmed: 0.42x average \u2014 lower conviction"
+        "Not near a key level (support 418.67, resistance 495.9)",
+        "Volume not confirmed: 0.41x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -52,8 +52,8 @@
     {
       "symbol": "TSLA",
       "signal": "AVOID",
-      "price": 384.24,
-      "price_change_pct": -0.41,
+      "price": 385.83,
+      "price_change_pct": -1.95,
       "candle": "Bearish Candle",
       "candle_signal": "SELL",
       "candle_strength": "Weak",
@@ -61,14 +61,14 @@
       "support": 343.6,
       "resistance": 430.5,
       "volume_confirmed": false,
-      "vol_ratio": 0.46,
-      "sl_price": 378.48,
-      "tgt_price": 395.77,
+      "vol_ratio": 0.65,
+      "sl_price": 380.04,
+      "tgt_price": 397.4,
       "reasons": [
         "Candle reading (SELL) not confirmed by level or volume \u2014 treated as noise",
         "Candle: Bearish Candle (Weak)",
         "Not near a key level (support 343.6, resistance 430.5)",
-        "Volume not confirmed: 0.46x average \u2014 lower conviction"
+        "Volume not confirmed: 0.65x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -76,23 +76,23 @@
     {
       "symbol": "NVDA",
       "signal": "AVOID",
-      "price": 140.11,
-      "price_change_pct": -1.23,
-      "candle": "Bearish Candle",
-      "candle_signal": "SELL",
+      "price": 141.85,
+      "price_change_pct": 0.01,
+      "candle": "Bullish Candle",
+      "candle_signal": "BUY",
       "candle_strength": "Weak",
       "near_level": "none",
       "support": 118.25,
       "resistance": 159.98,
       "volume_confirmed": false,
-      "vol_ratio": 0.51,
-      "sl_price": 138.01,
-      "tgt_price": 144.31,
+      "vol_ratio": 0.54,
+      "sl_price": 139.72,
+      "tgt_price": 146.11,
       "reasons": [
-        "Candle reading (SELL) not confirmed by level or volume \u2014 treated as noise",
-        "Candle: Bearish Candle (Weak)",
+        "Candle reading (BUY) not confirmed by level or volume \u2014 treated as noise",
+        "Candle: Bullish Candle (Weak)",
         "Not near a key level (support 118.25, resistance 159.98)",
-        "Volume not confirmed: 0.51x average \u2014 lower conviction"
+        "Volume not confirmed: 0.54x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
@@ -100,8 +100,8 @@
     {
       "symbol": "AMZN",
       "signal": "BUY",
-      "price": 273.99,
-      "price_change_pct": -0.02,
+      "price": 274.04,
+      "price_change_pct": -0.06,
       "candle": "Bullish Candle",
       "candle_signal": "BUY",
       "candle_strength": "Weak",
@@ -109,13 +109,13 @@
       "support": 245.56,
       "resistance": 275.6,
       "volume_confirmed": false,
-      "vol_ratio": 0.46,
-      "sl_price": 269.88,
-      "tgt_price": 282.21,
+      "vol_ratio": 0.53,
+      "sl_price": 269.93,
+      "tgt_price": 282.26,
       "reasons": [
         "Candle: Bullish Candle (Weak)",
         "Price near resistance (support 245.56, resistance 275.6)",
-        "Volume not confirmed: 0.46x average \u2014 lower conviction"
+        "Volume not confirmed: 0.53x average \u2014 lower conviction"
       ],
       "source": "yahoo",
       "market": "US"
